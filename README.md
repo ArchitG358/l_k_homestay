@@ -1,6 +1,6 @@
 # L&K Homestay — website
 
-The website for L&K Homestay, Ujjain — five furnished 2BHK and 3BHK flats near the Mahakaleshwar Jyotirlinga, run by brothers Lav and Kush.
+The website for L&K Homestay, Ujjain — furnished 2BHK and 3BHK flats near the Mahakaleshwar Jyotirlinga, run by brothers Lav and Kush.
 
 **Live at [lkhomestay.co.in](https://lkhomestay.co.in)**
 
@@ -12,6 +12,7 @@ Plain HTML and CSS. No framework, no build step — edit a file, push, it's live
 index.html                  home page
 bhasma-aarti.html           guide: Bhasma Aarti timings and booking
 how-to-reach-ujjain.html    guide: airport, trains, road
+things-to-do-in-ujjain.html guide: temples, ghats, two-day plan
 faq.html                    guest questions
 styles.css                  all styling, shared by every page
 images/                     property photos, temple photos, logo

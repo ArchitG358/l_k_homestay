@@ -23,3 +23,6 @@ images/logo-footer.jpg
 # committed or they become publicly readable.
 analysis - temp/
 *.analysis.md
+
+# Local-only review pages (design options to compare). Never deploy.
+_review/
